@@ -1,0 +1,79 @@
+动漫周边管理系统 - 文件保存清单
+==========================================
+
+保存位置: E:\Desktop\anime-store\
+
+已保存的文件包括：
+
+【后端文件 (Backend)】
+✅ Django项目配置
+  - backend/manage.py
+  - backend/requirements.txt
+  - backend/anime_store/settings.py
+  - backend/anime_store/urls.py
+  - backend/anime_store/wsgi.py
+  - backend/anime_store/asgi.py
+
+✅ 用户模块 (users)
+  - models.py, views.py, serializers.py
+  - urls.py, admin.py, apps.py
+
+✅ 商品模块 (products)
+  - models.py, views.py, serializers.py
+  - urls.py, admin.py, apps.py
+
+✅ 订单模块 (orders)
+  - models.py, views.py, serializers.py
+  - urls.py, admin.py, apps.py
+
+✅ 社区模块 (community)
+  - models.py, views.py, serializers.py
+  - urls.py, admin.py, apps.py
+
+✅ 数据分析模块 (analytics)
+  - views.py, urls.py, apps.py
+
+【前端文件 (Frontend)】
+✅ 配置文件
+  - frontend/package.json
+  - frontend/vite.config.js
+  - frontend/index.html
+
+✅ 核心文件
+  - frontend/src/main.js
+  - frontend/src/App.vue
+  - frontend/src/api/index.js
+  - frontend/src/stores/user.js
+  - frontend/src/router/index.js
+
+【文档文件】
+✅ README.md
+✅ .gitignore
+✅ SETUP.md (待创建)
+
+【说明】
+由于前端视图组件文件较多（约15个Vue文件），如需完整保存所有前端视图文件，
+请告知，我可以继续保存剩余的视图组件文件。
+
+主要缺失的前端视图文件：
+- components/NavBar.vue
+- views/Home.vue
+- views/Login.vue
+- views/Register.vue
+- views/Products.vue
+- views/ProductDetail.vue
+- views/Orders.vue
+- views/Community.vue
+- views/Cart.vue
+- views/admin/Dashboard.vue
+- views/admin/Products.vue
+- views/admin/Orders.vue
+- views/admin/Analytics.vue
+
+如需继续保存这些文件，请告知。
+
+
+
+
+
+
